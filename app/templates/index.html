@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block title %}Home | CloudNova Solutions{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <div class="hero-text">
+        <h1>Automated Website Deployment</h1>
+        <p>A beginner-friendly DevOps project demonstrating CI/CD with Docker, Jenkins, GitHub Actions, and Flask.</p>
+        <a href="{{ url_for('services') }}" class="btn">Explore Services</a>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Why This Project?</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>🚀 CI/CD Pipeline</h3>
+            <p>Every code push automatically tests, builds, and deploys the app using Jenkins or GitHub Actions.</p>
+        </div>
+        <div class="card">
+            <h3>🐳 Dockerized</h3>
+            <p>The whole app runs inside a lightweight Docker container, so it works the same everywhere.</p>
+        </div>
+        <div class="card">
+            <h3>🔗 API Powered</h3>
+            <p>A Flask REST API serves live JSON data, fetched dynamically by the frontend JavaScript.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="api-demo">
+    <h2>Live API Demo</h2>
+    <p>This data below is fetched live from the Flask backend at <code>/api/services</code>:</p>
+    <ul id="services-list">Loading services...</ul>
+</section>
+{% endblock %}

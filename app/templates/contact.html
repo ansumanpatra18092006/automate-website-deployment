@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}Contact | CloudNova Solutions{% endblock %}
+
+{% block content %}
+<section class="page-header">
+    <h1>Contact Us</h1>
+</section>
+
+<section class="section">
+    <form class="contact-form" id="contactForm">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Your message" required></textarea>
+
+        <button type="submit" class="btn">Send Message</button>
+    </form>
+    <p id="formStatus"></p>
+</section>
+{% endblock %}

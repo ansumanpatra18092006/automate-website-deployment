@@ -1,0 +1,30 @@
+# =============================================================
+# docker-compose.yml
+# Makes it a one-command job to build and run the app locally:
+#
+#     docker-compose up --build
+#
+# Beginner note: docker-compose is a tool for defining and running
+# multi-container Docker applications. Here we only have ONE
+# service (the Flask website), but this file makes local
+# development easy and is a natural place to add more services
+# later (e.g. a database, a reverse proxy, Redis, etc.).
+# =============================================================
+
+version: "3.9"
+
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: cicd-demo-website:latest
+    container_name: cicd-demo-website
+    ports:
+      # <host_port>:<container_port>
+      # Visit http://localhost:5000 after running docker-compose up
+      - "5000:5000"
+    environment:
+      - FLASK_APP=app.py
+      - FLASK_ENV=production
+    restart: unless-stopped

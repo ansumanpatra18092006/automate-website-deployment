@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block title %}Services | CloudNova Solutions{% endblock %}
+
+{% block content %}
+<section class="page-header">
+    <h1>Our Services</h1>
+</section>
+
+<section class="section">
+    <div class="cards">
+        <div class="card">
+            <h3>Web Development</h3>
+            <p>Responsive, modern websites built with HTML, CSS, and JavaScript.</p>
+        </div>
+        <div class="card">
+            <h3>DevOps Consulting</h3>
+            <p>Setting up robust CI/CD pipelines using Jenkins and GitHub Actions.</p>
+        </div>
+        <div class="card">
+            <h3>Cloud Deployment</h3>
+            <p>Containerizing and deploying applications reliably using Docker.</p>
+        </div>
+    </div>
+    <p class="note">
+        This exact data is also available as JSON at
+        <a href="/api/services">/api/services</a> - proving the frontend
+        and backend are properly connected.
+    </p>
+</section>
+{% endblock %}

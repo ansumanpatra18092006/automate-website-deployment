@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}About | CloudNova Solutions{% endblock %}
+
+{% block content %}
+<section class="page-header">
+    <h1>About This Project</h1>
+</section>
+
+<section class="section">
+    <h2>Project Purpose</h2>
+    <p>
+        This project was built to demonstrate a complete, end-to-end DevOps
+        workflow that a beginner can understand, run locally, and present
+        confidently. It covers the full lifecycle: writing code, version
+        control, containerization, continuous integration, and continuous
+        deployment.
+    </p>
+
+    <h2>What You'll Learn</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Git & GitHub</h3>
+            <p>Version control basics: commit, push, pull, and collaborate.</p>
+        </div>
+        <div class="card">
+            <h3>Docker</h3>
+            <p>Packaging an app with all its dependencies into one portable image.</p>
+        </div>
+        <div class="card">
+            <h3>Jenkins & GitHub Actions</h3>
+            <p>Automating build, test, and deployment steps on every code change.</p>
+        </div>
+    </div>
+</section>
+{% endblock %}
